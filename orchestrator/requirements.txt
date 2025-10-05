@@ -1,0 +1,8 @@
+fastapi
+httpx
+langchain
+langchain-core
+openai
+pydantic
+pytest
+uvicorn
